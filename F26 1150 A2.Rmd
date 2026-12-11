@@ -1,0 +1,241 @@
+---
+title: "STAT 1150 - Assignment 2"
+author: "Student Name (Student Number)"
+date: "`r Sys.Date()`"
+output:
+  pdf_document: default
+---
+
+# Instructions
+
+To properly view the assignment questions, knit this file to .PDF and view the output. In general, you should knit your assignment after each code chunk to avoid having to find any markdown related errors at the end.
+
+To answer the R-based questions, add code as needed into the R code chunks below the question. Where applicable, replace the "Delete this text; ..." with your own text response. Be sure when adding in text responses to never copy and paste symbols from outside of the document. Only use the symbols on your keyboard. **Do not** delete the question text, or modify any other part of the code except for the "author" in Line 3. 
+
+You will have a link in your email that takes you to the Crowdmark submission page. Once you have completed the assignment, knit it to .PDF and upload your output to Crowdmark. Make sure you set your Name and Student Number in the Author section of this document (Line 3). Do not alter the title or the date. Please note that if you do not submit a knit .PDF file, you will be given a grade of zero on the assignment.
+
+After you knit your assignment to PDF, check your code chunks. If your code at any point runs off the page, find the nearest comma, click to the right of it, and press Enter (or Return if you are on a Mac). This will force a break in the code so that it goes onto the next line. All of your code must be readable in the final submission.
+
+\textbf{Use R commands to answer all R based questions - do not use R as a calculator.}
+
+\textbf{It is good practice to knit the document after each code chunk. This will enable you to easily locate any errors reported by R.}
+
+All calculations and output must be visible in the final knit PDF.  Your work must be done using the same formatting, functions, and packages as in your labs and course notes, unless otherwise specified. You may speak to your classmates about ideas and what functions/arguments you may need to use but you may not directly show your code/output to your classmates. 
+
+The use of generative artificial intelligence (genAI) tools and apps is strictly prohibited for all assignments in this course. This includes ChatGPT, Claude and any other AI writing and coding assistants. Use of genAI in this course constitutes an act of academic dishonesty. This course policy is designed to promote your learning and intellectual development and to help you reach course learning outcomes. 
+
+The assignment is due by 11:59 p.m. on Thursday, December 10. For each day (or partial day) that the submission is late, there will be a 25% penalty applied after the assignment is graded. Note that even if your assignment is submitted a few minutes late, that counts as the next day.
+
+Deadline extensions are not granted for any reason--note that this applies to students registered with Student Accessibility Services as well. All assignments in this course are designed with integrated accommodations. The assignment is intended to take at most a few hours to complete, but you are given a full week. Thus, any accommodation related extensions are built-in to the original deadline. 
+
+If you have an issue that you can't resolve without someone looking at your work (e.g., you get an error when knitting your document and you can't figure out what the error is), please see a TA in the Help Centre in 106-110 Allen.
+
+# Questions [26 marks]
+
+If you have not already installed the `BSDA` package, do so by typing `install.packages("BSDA")` into the console and pressing enter.
+
+Run the code chunk below to load the `BSDA` package.
+
+```{r}
+library(BSDA)
+```
+
+We will be using the `iris` dataset in R, which contains measurements taken on 150 iris flowers (total) from three species: setosa, versicolor and virginica. For each flower, four measurements were recorded: `Sepal.Length`, `Petal.Length`, `Sepal.Width` and `Petal.Width`, all measured in cm. This dataset is built into R and does not need to be loaded. Have a look at the structure of the dataset by typing `head(iris)` into the console. For the first three questions, we are going to ignore that there are different species in the dataset, and consider them all together.
+
+## Question 1 [8 marks]
+
+Suppose that the sepal width of all iris flowers (not just those in the dataset) are known to have a standard deviation of 0.45 cm. 
+
+### Part (a) [1 mark]
+
+Use a single `R` command to construct a 98\% confidence interval for the true mean sepal width of all iris flowers.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (b) [1 mark]
+
+Provide an interpretation of the confidence interval from part (a), in the context of the question. 
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+### Part (c) [1 mark]
+
+How many flowers would we have to sample in order to estimate the true mean sepal width to within 0.1 cm with 95\% confidence? Use an `R` command to answer.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (d) [1 mark]
+
+Use a single `R` command to conduct a hypothesis test at the 2\% level of significance to determine if the true mean sepal width of all iris flowers is greater than 3 cm.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (e) [1 mark]
+
+What is the test statistic and the P-value from the test in Part (d)?
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+### Part (f) [1 mark]
+
+Write a proper conclusion for the test.
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+### Part (g) [1 mark]
+
+Interpret the p-value of this test.
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+### Part (h) [1 mark]
+
+Could the confidence interval from part (a) be used to conduct the test in part (d)? Why/why not?
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+## Question 2 [4 marks]
+
+Let's now consider the (more likely) scenario, where the petal widths of all iris flowers have an unknown standard deviation.
+
+### Part (a) [1 mark]
+
+Use a single `R` command to construct a 95\% confidence interval for the true mean petal width of iris flowers.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (b) [1 mark]
+
+Use a single `R` command to conduct a hypothesis test at the 5\% level of significance to determine if the true mean petal width of iris flowers differs from 1.4 cm.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (c) [1 mark]
+
+Write the test statistic and P-value for the test from part (b).
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+### Part (d) [1 mark]
+
+Write a proper conclusion for the test.
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+
+
+## Question 3 [5 marks]
+
+We would like to determine whether the petal length is less than the sepal length on average for iris flowers at the 1\% level of significance. The differences are defined as `Petal.Length - Sepal.Length`.
+
+### Part (a) [1 mark]
+
+Use a single `R` command to conduct the appropriate test of significance.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (b) [1 mark]
+
+What is the test statistic for the test from Part (a)?
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+### Part (c) [3 marks]
+ 
+We would like to use the critical value method to conduct the test from Part (a). Use `R` to calculate the critical value for this test, then write the decision rule and a proper conclusion for the test.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+## Question 4 [6 marks]
+
+We would like to compare the true mean petal widths of virginica flowers and versicolor flowers.
+
+Run the following `R` code, which extracts the petal widths of virginica flowers and versicolor flowers, and stores them in two separate vectors, `virginica.width` and `versicolor.width`. There are 50 virginica flowers and 50 versicolor flowers in the sample.
+
+```{r}
+virginica.width <- iris$Petal.Width[iris$Species == "virginica"]
+versicolor.width <- iris$Petal.Width[iris$Species == "versicolor"]
+```
+
+### Part (a) [1 mark]
+
+Calculate the sample standard deviations of petal widths for both virginica flowers and versicolor flowers.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (b) [1 mark]
+
+Construct a 90\% confidence interval for the difference in true mean petal widths for virginica and versicolor flowers.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (c) [1 mark]
+
+Provide an interpretation of the confidence interval from Part (b), in the context of the question.
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+### Part (d) [1 mark]
+
+We would like to determine if there is a difference between the true mean petal width of virginica flowers and the true mean petal width of versicolor flowers. Conduct the appropriate test of significance with $\alpha = 0.10$.
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (e) [2 marks]
+
+Could we have used the confidence interval from Part (b) to conduct the test from Part (d)? Why/why not? If we could use it, what would the conclusion be and why?
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
+
+## Question 5 [3 marks]
+
+Run the following `R` code, which extracts the sepal widths of virginica flowers and versicolor flowers, and stores them in two separate vectors, `virginica.sepal` and `versicolor.sepal`. There are 50 virginica flowers and 50 versicolor flowers in the sample.
+
+```{r}
+virginica.sepal <- iris$Sepal.Width[iris$Species == "virginica"]
+versicolor.sepal <- iris$Sepal.Width[iris$Species == "versicolor"]
+```
+
+### Part (a) [1 mark]
+
+Make a plot with `virginica.width` on the x-axis and `virginica.sepal` on the y-axis. 
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (b) [1 mark]
+
+Numerically compare the correlation between petal and sepal widths for virginica flowers and versicolor flowers. 
+
+```{r}
+#Delete this line (including the # symbol) and place your code here.
+```
+
+### Part (c) [1 mark]
+
+Which species has the stronger correlation? 
+
+*Delete this text; type your answer here. Do not copy and paste any symbols from outside sources, and do not remove the asterisks.*
